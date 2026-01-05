@@ -1,0 +1,195 @@
+@charset "UTF-8";
+
+@font-face {
+    font-family: "Dancing Script";
+    src: url(../fonts/DancingScript-VariableFont_wght.ttf);
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: "GreatVibes";
+    src: url(../fonts/GreatVibes-Regular.ttf);
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: "Pacifico";
+    src: url(../fonts/Pacifico-Regular.ttf);
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: "Playfair";
+    src: url(../fonts/Playfair-VariableFont_opsz\,wdth\,wght.ttf);
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: "Montserrat";
+    src: url(../fonts/Montserrat-VariableFont_wght.ttf);
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: "Lora";
+    src: url(../fonts/Lora-VariableFont_wght.ttf);
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: "Poppins";
+    src: url(../fonts/Poppins-Black.ttf);
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: "Raleway";
+    src: url(../fonts/Raleway-VariableFont_wght.ttf);
+    font-weight: normal;
+    font-style: normal;
+}
+
+:root {
+    --cor1: #CFABFF;
+    --cor2: #B47CFF;
+    --cor3: #7A16FF;
+    --cor4: #3F0093;
+    --cor5: #310071;
+
+    --fonte-titulo1: "Dancing Script";
+    --fonte-frase: "GreatVibes";
+    --fonte-titulo2: "Pacifico";
+    --fonte-destaque: "Playfair";
+    --fonte-paragrafo: "Lora";
+    --fonte-texto: "Montserrat";
+    --fonte-conteudo: "Poppins";
+    --fonte-menu-texto: "Raleway";
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--fonte-paragrafo);
+    background: black url(../images/background.png) fixed;
+    color: white;
+}
+
+header {
+    background-image: linear-gradient(to bottom, var(--cor3), var(--cor4));
+    color: white;
+    text-align: center;
+    box-shadow: 0px 5px 5px rgba(0, 0, 0, 0.438);
+
+    h1 {
+        padding: 20px;
+    }
+
+    menu {
+        text-align: left;
+        margin: 0px 10px;
+        padding: 15px;
+
+        a {
+            font-family: var(--fonte-menu-texto);
+            color: white;
+            border-radius: 10px;
+            padding: 10px 20px;
+            margin: 0 5px;
+            text-decoration: none;
+            transition: 0.2s;
+        }
+
+        a:hover {
+            background-color: var(--cor5);
+            color: var(--cor1);
+            border-radius: 10px;
+            box-shadow: 0px 2px 3px rgba(0, 0, 0, 0.418);
+        }
+    }
+}
+
+article {
+    border: 2px dashed var(--cor2);
+    background-color: rgba(10, 10, 14, 0.774);
+    max-width: 750px;
+    height: 100%;
+    padding: 10px;
+    margin: auto;
+    align-items: flex-end;
+}
+
+article > div#container > a {
+    font-family: var(--fonte-texto);
+    text-decoration: none;
+    color: transparent;
+    padding-top: 140px;
+    font-size: 30px;
+    text-align: center;
+    transition: 0.2s;
+}
+
+article > div#container > a:hover {
+    color: white;
+    background-color: #7646b8;
+    min-width: 305px;
+    height: 305px;
+    transform: translateY(-5px);
+    transform: translateX(5px);
+}
+
+div#container {
+    background-color: #310071a6;
+    border: 2px dotted black;
+    border-radius: 2em;
+    padding: 10px;
+    overflow: auto;
+    display: flex;
+    margin: auto;
+    margin-top: 15px;
+    margin-bottom: 0;
+    min-width: 350px;
+    gap: 30px;
+}
+
+.content {
+    display: inline-block;
+    border-radius: 1em;
+    box-shadow: 5px 5px 3px rgba(0, 0, 0, 0.438);
+    min-width: 300px;
+    height: 300px;
+    margin: 20px;
+}
+
+#texto {
+    background: var(--cor2) url(../images/icon-texto.png);
+}
+
+#desenhos {
+    background: var(--cor2) url(../images/icon-desenhos.png);
+}
+
+#shipps {
+    background: var(--cor2) url(../images/icon-shipps.png);
+}
+
+#video-container {
+    background-color: var(--cor4);
+    margin: 10px auto auto auto;
+    border: 2px dotted var(--cor3);
+    border-radius: 0.5em;
+    padding: 20px;
+    padding: 29% 50%;
+    position: relative;
+}
+
+iframe {
+    position: absolute;
+    top: 2.5%;
+    left: 2%;
+    width: 96%;
+    height: 95%;
+}

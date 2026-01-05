@@ -1,0 +1,197 @@
+@charset "UTF-8";
+
+@font-face {
+    font-family: "Dancing Script";
+    src: url(../fonts/DancingScript-VariableFont_wght.ttf);
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: "GreatVibes";
+    src: url(../fonts/GreatVibes-Regular.ttf);
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: "Pacifico";
+    src: url(../fonts/Pacifico-Regular.ttf);
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: "Playfair";
+    src: url(../fonts/Playfair-VariableFont_opsz\,wdth\,wght.ttf);
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: "Montserrat";
+    src: url(../fonts/Montserrat-VariableFont_wght.ttf);
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: "Lora";
+    src: url(../fonts/Lora-VariableFont_wght.ttf);
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: "Poppins";
+    src: url(../fonts/Poppins-Black.ttf);
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: "Raleway";
+    src: url(../fonts/Raleway-VariableFont_wght.ttf);
+    font-weight: normal;
+    font-style: normal;
+}
+
+:root {
+    --cor1: #CFABFF;
+    --cor2: #B47CFF;
+    --cor3: #7A16FF;
+    --cor4: #3F0093;
+    --cor5: #310071;
+
+    --fonte-titulo1: "Dancing Script";
+    --fonte-frase: "GreatVibes";
+    --fonte-titulo2: "Pacifico";
+    --fonte-destaque: "Playfair";
+    --fonte-paragrafo: "Lora";
+    --fonte-texto: "Montserrat";
+    --fonte-conteudo: "Poppins";
+    --fonte-menu-texto: "Raleway";
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--fonte-paragrafo);
+    background: black url(../images/background.png) center fixed;
+    color: white;
+}
+
+header {
+    background-image: linear-gradient(to bottom, #7b16ffd5, var(--cor4));
+    color: white;
+    text-align: center;
+    box-shadow: 0px 5px 5px rgba(0, 0, 0, 0.438);
+
+    h1 {
+        font-family: var(--fonte-titulo2);
+        font-weight: normal;
+        padding: 10px;
+        padding-top: 35px;
+        font-size: 4vh;
+        text-shadow: 1px 1px 0px black;
+    }
+
+    p {
+        font-family: var(--fonte-destaque);
+        font-size: 3.5vh;
+        padding: 8px;
+        text-shadow: 1px 1px 0 black;
+    }
+
+    menu {
+        text-align: left;
+        margin: 0px 10px;
+        padding: 15px;
+
+        a {
+            font-family: var(--fonte-menu-texto);
+            color: white;
+            border-radius: 10px;
+            padding: 10px 20px;
+            margin: 0 5px;
+            text-decoration: none;
+            transition: 0.2s;
+        }
+
+        a:hover {
+            background-color: var(--cor5);
+            color: var(--cor1);
+            border-radius: 10px;
+            box-shadow: 0px 2px 3px rgba(0, 0, 0, 0.418);
+        }
+    }
+}
+
+main {
+    background-color: rgba(10, 10, 14, 0.774);
+    margin: auto;
+    padding: 20px;
+    max-width: 700px;
+    height: 100%;
+    align-items: flex-end;
+    box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.445);
+
+    h1 {
+        font-family: var(--fonte-titulo1);
+        background-image: linear-gradient(to right, rgba(22, 0, 43, 0.445), transparent);
+        text-align: center;
+        padding: 10px;
+        font-size: 5vh;
+        text-shadow: 2px 2px black;
+    }
+
+    h2 {
+        font-family: var(--fonte-destaque);
+        text-align: center;
+        text-shadow: 2px 2px black;
+    }
+
+    p {
+        text-align: justify;
+        font-family: var(--fonte-texto);
+        text-indent: 30px;
+        padding: 10px;
+        margin: 10px 0;
+        line-height: 2em;
+    }
+
+    #container {
+        display: flex;
+        justify-content: flex-end;
+        align-items: flex-end;
+    }
+}
+
+footer {
+    font-family: var(--fonte-paragrafo);
+    background-image: linear-gradient(to right, rgb(5, 0, 34), black, rgb(5, 0, 34));
+    color: white;
+    padding: 8px;
+    text-align: center;
+    box-shadow: inset 0 2px rgba(0, 0, 0, 0.418);
+
+    menu {
+        text-align: left;
+        margin: 0px 10px;
+        padding: 15px;
+
+        a {
+            font-family: var(--fonte-menu-texto);
+            color: white;
+            border-radius: 10px;
+            padding: 10px 20px;
+            margin: 0 5px;
+            text-decoration: none;
+            transition: 0.2s;
+        }
+
+        a:hover {
+            background-color: var(--cor5);
+            color: var(--cor1);
+            border-radius: 10px;
+            box-shadow: 0px 2px 3px rgba(0, 0, 0, 0.418);
+        }
+    }
+}
