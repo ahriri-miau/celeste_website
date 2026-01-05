@@ -50,7 +50,7 @@
 }
 
 :root {
-    --cor1: #CFABFF;
+    --cor1: #dabeff;
     --cor2: #B47CFF;
     --cor3: #7A16FF;
     --cor4: #3F0093;
@@ -116,15 +116,15 @@ article {
     border: 2px dashed var(--cor2);
     background-color: rgba(10, 10, 14, 0.774);
     max-width: 750px;
-    height: 100vh;
+    height: 89.5vh;
     padding: 10px;
     margin: auto;
-    align-items: flex-end;
 }
 
 article > div#container > a {
     font-family: var(--fonte-texto);
     text-decoration: none;
+    border: 2px dashed var(--cor3);
     color: transparent;
     padding-top: 140px;
     font-size: 30px;
@@ -135,15 +135,17 @@ article > div#container > a {
 article > div#container > a:hover {
     color: white;
     background-color: #7646b8;
-    min-width: 305px;
-    height: 305px;
+    border: 2px dashed var(--cor1);
+    box-shadow: inset 0px 0px 5px 5px rgba(0, 0, 0, 0.438);
+    min-width: 300px;
+    height: 300px;
     transform: translateY(-5px);
-    transform: translateX(5px);
+    transform: translateX(-25px);
 }
 
 div#container {
-    background-color: #310071a6;
-    border: 2px dotted black;
+    background-color: #31007136;
+    border: 2px dotted rgba(0, 0, 0, 0.39);
     border-radius: 2em;
     padding: 10px;
     overflow: auto;
@@ -152,28 +154,30 @@ div#container {
     margin-top: 15px;
     margin-bottom: 0;
     min-width: 350px;
+    box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.404);
     gap: 30px;
 }
 
 .content {
     display: inline-block;
     border-radius: 1em;
-    box-shadow: 5px 5px 3px rgba(0, 0, 0, 0.438);
-    min-width: 300px;
-    height: 300px;
+    min-width: 250px;
+    height: 250px;
     margin: 20px;
 }
 
 #texto {
-    background: var(--cor2) url(../images/icon-texto.png);
+    background: var(--cor1) url(../images/icon-texto.png) center;
+    margin-left: 40px;
 }
 
 #desenhos {
-    background: var(--cor2) url(../images/icon-desenhos.png);
+    background: var(--cor1) url(../images/icon-desenhos.png) center;
 }
 
 #shipps {
-    background: var(--cor2) url(../images/icon-shipps.png);
+    background: var(--cor1) url(../images/icon-shipps.png) center;
+    margin-right: 40px;
 }
 
 #video-container {
@@ -186,7 +190,7 @@ div#container {
     position: relative;
 }
 
-iframe {
+video {
     position: absolute;
     top: 2.5%;
     left: 2%;
